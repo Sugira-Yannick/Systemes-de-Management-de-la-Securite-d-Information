@@ -1,22 +1,21 @@
-﻿# Module Académique : SMSI — Fondations, Architecture et Maîtrise Opérationnelle
+# Systèmes de management de la sécurité de l'information
 
-## Vue d'ensemble
-Ressource sur les SMSI, la conformite, les risques et la gouvernance de la securite de l'information.
+Le SMSI selon ISO/CEI 27001:2022 : comment une organisation pilote sa sécurité par les risques.
 
-## Positionnement
-- Categorie : Repository technique
-- Role : ressource publiee dans l'ecosysteme Github-Nouveau-Modele, avec une structure HTML harmonisee.
-- Publication cible : [https://sugira-yannick.github.io/Systemes-de-Management-de-la-Securite-d-Information](https://sugira-yannick.github.io/Systemes-de-Management-de-la-Securite-d-Information)
+**Lire le cours :** https://sugira-yannick.github.io/Systemes-de-Management-de-la-Securite-d-Information/
 
-## Contenu
-- Structure : 1 fichier(s) HTML au niveau du repository.
-- Point d'entree principal : index.html quand il est present.
-- Objectif : proposer un contenu lisible, utile et professionnel pour la pedagogie, la reference technique et la valorisation du parcours.
+## Au programme
 
-## Utilisation
-1. Ouvrir la version publiee via GitHub Pages.
-2. Parcourir les sections HTML selon le besoin : apprentissage, revision, demonstration ou consultation rapide.
-3. Revenir au portail principal pour naviguer vers les autres repositories.
+- Structure de la norme et cycle d'amélioration continue
+- Appréciation des risques (clauses 6.1.2 et 8.2)
+- Traitement des risques (clauses 6.1.3 et 8.3)
+- Informations documentées obligatoires
+- Normes associées, continuité d'activité ISO 22301
 
-## Intention
-Ce repository fait partie d'un ensemble plus large consacre a l'administration systeme et reseau, a la securite, au cloud hybride et aux pratiques DevOps. Le but est de construire une presence web claire, coherente et credible pour des usages pedagogiques, techniques et recrutement.
+## Organisation
+
+Chaque module suit le même fil : une analogie pour poser le modèle mental, l'architecture, les mécanismes internes pas à pas, les protocoles et outils, les erreurs de raisonnement courantes, la façon d'aborder un incident, puis une synthèse à retenir et des pistes pour aller plus loin.
+
+## Licence
+
+Contenu sous licence [CC BY-NC-SA 4.0](LICENSE) : réutilisation libre en citant la source, sans usage commercial, et partage dans les mêmes conditions.
